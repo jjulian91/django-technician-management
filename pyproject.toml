@@ -1,0 +1,46 @@
+[project]
+name = "django-technician-management"
+version = "0.1.0"
+description = "A reusable Django app for technician/employee management"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"},
+]
+keywords = ["django", "technician", "employee", "management", "scheduling"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: Django",
+    "Framework :: Django :: 3.2",
+    "Framework :: Django :: 4.0",
+    "Framework :: Django :: 4.1",
+    "Framework :: Django :: 4.2",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+dependencies = [
+    "Django>=3.2,<5.0",
+    "pytz>=2021.1",
+]
+
+[project.optional-dependencies]
+auditlog = ["django-auditlog>=2.0.0"]
+phone = ["django-phone-field>=1.0.0"]
+emoji = ["emoji>=2.0.0"]
+generics = ["django-generics-framework @ git+https://github.com/jjulian91/django-generics-framework.git"]
+settings = ["django-settings-management @ git+https://github.com/jjulian91/django-settings-management.git"]
+invoice = ["django-invoice-management @ git+https://github.com/jjulian91/django-invoice-management.git"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
